@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Entrar{% endblock title %}
+{% block body_class %}auth-page{% endblock body_class %}
+{% block content %}
+<div class="auth-wrapper">
+    <section class="auth-card">
+        <div class="auth-visual">
+            <img src="{{ url_for('static', filename='images/snarelogovertical.jpg') }}" alt="SNARE Logo">
+        </div>
+        <div class="auth-content">
+            <div class="auth-icon">
+                <span>🔐</span>
+            </div>
+            <h1 class="auth-title">Login SNARE</h1>
+            <form class="auth-form" method="POST" action="{{ url_for('routes.login') }}" novalidate>
+                {{ form.hidden_tag() }}
+                <div class="form-group">
+                    {{ form.email.label }}
+                    {{ form.email(class="form-control", placeholder="email@snare.com") }}
+                </div>
+                <div class="form-group">
+                    {{ form.password.label }}
+                    {{ form.password(class="form-control", placeholder="Senha") }}
+                </div>
+                <div class="form-options">
+                    <label>
+                        {{ form.remember() }} Lembrar-me
+                    </label>
+                    <a href="#">Esqueceu a senha?</a>
+                </div>
+                {{ form.submit(class="auth-submit", value="Entrar") }}
+            </form>
+            <div class="social-divider">Ou continue com</div>
+            <div class="social-login">
+                <button class="social-btn google" title="Entrar com Google">
+                    <img src="{{ url_for('static', filename='images/gmail-icon.png') }}" alt="Google">
+                </button>
+            </div>
+            <p class="auth-alt-action">
+                Ainda não tem conta? <a href="{{ url_for('routes.register') }}">Criar conta</a>
+            </p>
+        </div>
+    </section>
+</div>
+{% endblock content %}

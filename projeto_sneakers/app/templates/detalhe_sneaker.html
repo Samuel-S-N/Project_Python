@@ -1,0 +1,156 @@
+{% extends "base.html" %}
+{% block title %}{{ sneaker.name }}{% endblock title %}
+{% block content %}
+<section class="container">
+    <article class="sneaker-card" style="max-width: 720px; margin: 2rem auto;">
+        {% set images = sneaker.get_images() %}
+        {% if images and images|length > 0 %}
+            <div class="image-gallery">
+                <div class="gallery-main">
+                    <button class="gallery-nav-btn gallery-prev" aria-label="Imagem anterior" style="display: none;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 18l-6-6 6-6"/>
+                        </svg>
+                    </button>
+                    <img id="main-image" src="{{ url_for('static', filename='images/sneakers/' ~ images[0]) }}" alt="{{ sneaker.brand }} {{ sneaker.name }}">
+                    <button class="gallery-nav-btn gallery-next" aria-label="Próxima imagem" style="display: {% if images|length > 1 %}block{% else %}none{% endif %};">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18l6-6-6-6"/>
+                        </svg>
+                    </button>
+                </div>
+                {% if images|length > 1 %}
+                    <div class="gallery-thumbnails">
+                        {% for image in images %}
+                            <button class="thumbnail-btn {% if loop.index0 == 0 %}active{% endif %}" data-image-index="{{ loop.index0 }}" aria-label="Ver imagem {{ loop.index }}">
+                                <img src="{{ url_for('static', filename='images/sneakers/' ~ image) }}" alt="{{ sneaker.brand }} {{ sneaker.name }} - Vista {{ loop.index }}">
+                            </button>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+            </div>
+        {% else %}
+            <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="{{ sneaker.brand }} {{ sneaker.name }}">
+        {% endif %}
+        <div>
+            <h2>{{ sneaker.name }} {{ sneaker.colorway or '' }}</h2>
+            <p><strong>Marca:</strong> {{ sneaker.brand }}</p>
+            {% if sneaker.colorway %}
+                <p><strong>Colorway:</strong> {{ sneaker.colorway }}</p>
+            {% endif %}
+            <p><strong>Estilo:</strong> {{ sneaker.type }}</p>
+            {% if sneaker.color %}
+                <p><strong>Cor:</strong> {{ sneaker.color }}</p>
+            {% endif %}
+            {% set cores = sneaker.get_colors() %}
+            {% if cores and cores|length > 1 %}
+                <p><strong>Cores:</strong> {{ cores|join(', ') }}</p>
+            {% endif %}
+            <p>{{ sneaker.description }}</p>
+        </div>
+        <div class="card-actions">
+            <a class="link-button" href="{{ url_for('routes.catalogo') }}">Voltar ao catálogo</a>
+            {% if current_user.is_authenticated %}
+                <form method="POST" action="{{ url_for('routes.add_favorite', sneaker_id=sneaker.id) }}">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+                    <button class="link-button" type="submit">Adicionar aos favoritos</button>
+                </form>
+            {% endif %}
+            {% if current_user.is_authenticated and current_user.email == 'admin@snare.com' %}
+                <form method="POST" action="{{ url_for('routes.delete_sneaker', sneaker_id=sneaker.id) }}" onsubmit="return confirm('Tem certeza que deseja deletar este sneaker? Esta ação não pode ser desfeita.');">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+                    <button class="link-button" type="submit" style="color: #dc3545;">Deletar</button>
+                </form>
+            {% endif %}
+        </div>
+    </article>
+</section>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const images = {{ images|tojson if images else '[]' }};
+        
+        // Debug: verifica dados recebidos
+        console.log('Imagens recebidas:', images);
+        console.log('Tipo:', typeof images);
+        console.log('É array?', Array.isArray(images));
+        console.log('Quantidade:', images ? images.length : 0);
+        
+        if (!images || !Array.isArray(images) || images.length <= 1) {
+            console.log('Galeria não será inicializada - menos de 2 imagens ou dados inválidos');
+            return;
+        }
+        
+        const mainImage = document.getElementById('main-image');
+        const prevBtn = document.querySelector('.gallery-prev');
+        const nextBtn = document.querySelector('.gallery-next');
+        const thumbnails = document.querySelectorAll('.thumbnail-btn');
+        
+        if (!mainImage || !prevBtn || !nextBtn) return;
+        
+        let currentIndex = 0;
+        
+        function updateImage(index) {
+            if (index < 0 || index >= images.length) return;
+            currentIndex = index;
+            const imagePath = '{{ url_for("static", filename="images/sneakers/") }}' + images[index];
+            mainImage.src = imagePath;
+            
+            // Atualiza miniaturas ativas
+            thumbnails.forEach((thumb, idx) => {
+                thumb.classList.toggle('active', idx === index);
+            });
+            
+            // Mostra/oculta botões de navegação
+            prevBtn.style.display = index > 0 ? 'flex' : 'none';
+            nextBtn.style.display = index < images.length - 1 ? 'flex' : 'none';
+        }
+        
+        function nextImage() {
+            if (currentIndex < images.length - 1) {
+                updateImage(currentIndex + 1);
+            }
+        }
+        
+        function prevImage() {
+            if (currentIndex > 0) {
+                updateImage(currentIndex - 1);
+            }
+        }
+        
+        // Event listeners
+        if (nextBtn) {
+            nextBtn.addEventListener('click', nextImage);
+        }
+        if (prevBtn) {
+            prevBtn.addEventListener('click', prevImage);
+        }
+        
+        thumbnails.forEach((thumb, index) => {
+            thumb.addEventListener('click', () => updateImage(index));
+        });
+        
+        // Navegação por teclado (apenas quando a galeria está visível)
+        let keyboardHandler = null;
+        const galleryMain = document.querySelector('.gallery-main');
+        if (galleryMain) {
+            galleryMain.addEventListener('mouseenter', () => {
+                keyboardHandler = (e) => {
+                    if (e.key === 'ArrowLeft') prevImage();
+                    if (e.key === 'ArrowRight') nextImage();
+                };
+                document.addEventListener('keydown', keyboardHandler);
+            });
+            
+            galleryMain.addEventListener('mouseleave', () => {
+                if (keyboardHandler) {
+                    document.removeEventListener('keydown', keyboardHandler);
+                    keyboardHandler = null;
+                }
+            });
+        }
+        
+        // Inicializa estado dos botões
+        updateImage(0);
+    });
+</script>
+{% endblock content %}

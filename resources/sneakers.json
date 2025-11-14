@@ -1,0 +1,353 @@
+[
+  {
+    "id": 1,
+    "modelo": "Air Jordan 3",
+    "cw": "Thinker Hatfield University Red",
+    "marca": "Jordan",
+    "estilo": "Basquete",
+    "cor": "Branco / Vermelho",
+    "cores": [
+      "Branco",
+      "Vermelho"
+    ],
+    "descricao": "Inspirado nos esboços originais de Tinker Hatfield, o Air Jordan 3 Retro Tinker SP (2019) usa a cor \"University Red\" do Air Max 1. Seu maior destaque é o Swoosh lateral, que pode ser trocado entre três designs diferentes, além da assinatura de Tinker e a marca NIKE AIR no calcanhar.",
+    "imagens": [
+      {
+        "filename": "AJ3am1_1.webp",
+        "url": "/static/images/sneakers/AJ3am1_1.webp",
+        "alt": "Air Jordan 3 - Vista 1"
+      },
+      {
+        "filename": "AJ3am1_2.webp",
+        "url": "/static/images/sneakers/AJ3am1_2.webp",
+        "alt": "Air Jordan 3 - Vista 2"
+      },
+      {
+        "filename": "AJ3am1_3.webp",
+        "url": "/static/images/sneakers/AJ3am1_3.webp",
+        "alt": "Air Jordan 3 - Vista 3"
+      }
+    ],
+    "imagem_principal": {
+      "filename": "AJ3am1_1.webp",
+      "url": "/static/images/sneakers/AJ3am1_1.webp",
+      "alt": "Air Jordan 3"
+    }
+  },
+  {
+    "id": 2,
+    "modelo": "Air Jordan 3",
+    "cw": "Tinker Black Cement Gold",
+    "marca": "Jordan",
+    "estilo": "Basquete",
+    "cor": "Preto / Cinza",
+    "cores": [
+      "Preto",
+      "Cinza"
+    ],
+    "descricao": "O Air Jordan 3 Tinker \"Black Cement\" é uma homenagem direta a Tinker Hatfield. Ele celebra dois marcos do designer: seu primeiro tênis Jordan (o próprio AJ3) e seu primeiro design para a Nike (o Air Max 1).",
+    "imagens": [
+      {
+        "filename": "aj3cg_1.webp",
+        "url": "/static/images/sneakers/aj3cg_1.webp",
+        "alt": "Air Jordan 3 - Vista 1"
+      },
+      {
+        "filename": "aj3cg_2.webp",
+        "url": "/static/images/sneakers/aj3cg_2.webp",
+        "alt": "Air Jordan 3 - Vista 2"
+      },
+      {
+        "filename": "aj3cg_3.webp",
+        "url": "/static/images/sneakers/aj3cg_3.webp",
+        "alt": "Air Jordan 3 - Vista 3"
+      }
+    ],
+    "imagem_principal": {
+      "filename": "aj3cg_1.webp",
+      "url": "/static/images/sneakers/aj3cg_1.webp",
+      "alt": "Air Jordan 3"
+    }
+  },
+  {
+    "id": 3,
+    "modelo": "Air Jordan 4",
+    "cw": "Black Cat",
+    "marca": "Jordan",
+    "estilo": "Basquete",
+    "cor": "Preto",
+    "cores": [
+      "Preto"
+    ],
+    "descricao": "O Air Jordan IV 'Black Cat', um dos modelos mais notáveis da linha, está de volta. Lançado originalmente em 2006 e batizado com um dos apelidos de Michael Jordan, este tênis retorna em sua icônica versão totalmente preta, com construção em couro nobuck.",
+    "imagens": [
+      {
+        "filename": "aj4bc_1.webp",
+        "url": "/static/images/sneakers/aj4bc_1.webp",
+        "alt": "Air Jordan 4 - Vista 1"
+      },
+      {
+        "filename": "aj4bc_2.webp",
+        "url": "/static/images/sneakers/aj4bc_2.webp",
+        "alt": "Air Jordan 4 - Vista 2"
+      },
+      {
+        "filename": "aj4bc_3.webp",
+        "url": "/static/images/sneakers/aj4bc_3.webp",
+        "alt": "Air Jordan 4 - Vista 3"
+      }
+    ],
+    "imagem_principal": {
+      "filename": "aj4bc_1.webp",
+      "url": "/static/images/sneakers/aj4bc_1.webp",
+      "alt": "Air Jordan 4"
+    }
+  },
+  {
+    "id": 4,
+    "modelo": "Air Jordan 4",
+    "cw": "University Blue",
+    "marca": "Jordan",
+    "estilo": "Basquete",
+    "cor": "Azul",
+    "cores": [
+      "Azul"
+    ],
+    "descricao": "O Air Jordan 4 \"University Blue\" (2021) destaca-se pelo cabedal premium em camurça genuína azul. Ele combina materiais de alta qualidade com detalhes clássicos, como a rede OG e os respingos de cimento \"cement\" nas abas e entressola, finalizado com uma etiqueta jock na língua.",
+    "imagens": [
+      {
+        "filename": "aj4ub_1.jpg",
+        "url": "/static/images/sneakers/aj4ub_1.jpg",
+        "alt": "Air Jordan 4 - Vista 1"
+      },
+      {
+        "filename": "aj4ub_2.jpg",
+        "url": "/static/images/sneakers/aj4ub_2.jpg",
+        "alt": "Air Jordan 4 - Vista 2"
+      },
+      {
+        "filename": "aj4ub_3.jpg",
+        "url": "/static/images/sneakers/aj4ub_3.jpg",
+        "alt": "Air Jordan 4 - Vista 3"
+      }
+    ],
+    "imagem_principal": {
+      "filename": "aj4ub_1.jpg",
+      "url": "/static/images/sneakers/aj4ub_1.jpg",
+      "alt": "Air Jordan 4"
+    }
+  },
+  {
+    "id": 5,
+    "modelo": "Air Jordan 4",
+    "cw": "Bred",
+    "marca": "Jordan",
+    "estilo": "Basquete",
+    "cor": "Preto / Vermelho",
+    "cores": [
+      "Preto",
+      "Vermelho"
+    ],
+    "descricao": "O Air Jordan 4 'Bred' de 2019 comemora o 30º aniversário do modelo, recriando fielmente a cor que Michael Jordan usou durante \"The Shot\" em 1989. O tênis é fiel ao original, com cabedal em nobuck preto e a icônica marca Nike Air no calcanhar.",
+    "imagens": [
+      {
+        "filename": "aj4br_1.jpg",
+        "url": "/static/images/sneakers/aj4br_1.jpg",
+        "alt": "Air Jordan 4 - Vista 1"
+      },
+      {
+        "filename": "aj4br_2.jpg",
+        "url": "/static/images/sneakers/aj4br_2.jpg",
+        "alt": "Air Jordan 4 - Vista 2"
+      },
+      {
+        "filename": "aj4br_3.jpg",
+        "url": "/static/images/sneakers/aj4br_3.jpg",
+        "alt": "Air Jordan 4 - Vista 3"
+      }
+    ],
+    "imagem_principal": {
+      "filename": "aj4br_1.jpg",
+      "url": "/static/images/sneakers/aj4br_1.jpg",
+      "alt": "Air Jordan 4"
+    }
+  },
+  {
+    "id": 6,
+    "modelo": "Air Jordan 1 High",
+    "cw": "Chicago",
+    "marca": "Jordan",
+    "estilo": "Basquete",
+    "cor": "Branco / Preto / Vermelho",
+    "cores": [
+      "Branco",
+      "Preto",
+      "Vermelho"
+    ],
+    "descricao": "O Air Jordan 1 High OG \"Chicago\" é um dos modelos mais icônicos da linha Jordan. Lançado originalmente em 1985, este tênis apresenta um cabedal de couro branco com sobreposições em couro preto e vermelho, criando um design atemporal que se tornou um símbolo da cultura sneaker.",
+    "imagens": [
+      {
+        "filename": "aj1c_1.webp",
+        "url": "/static/images/sneakers/aj1c_1.webp",
+        "alt": "Air Jordan 1 High - Vista 1"
+      },
+      {
+        "filename": "aj1c_2.webp",
+        "url": "/static/images/sneakers/aj1c_2.webp",
+        "alt": "Air Jordan 1 High - Vista 2"
+      },
+      {
+        "filename": "aj1c_3.webp",
+        "url": "/static/images/sneakers/aj1c_3.webp",
+        "alt": "Air Jordan 1 High - Vista 3"
+      }
+    ],
+    "imagem_principal": {
+      "filename": "aj1c_1.webp",
+      "url": "/static/images/sneakers/aj1c_1.webp",
+      "alt": "Air Jordan 1 High"
+    }
+  },
+  {
+    "id": 7,
+    "modelo": "Air Jordan 1 High",
+    "cw": "University Blue",
+    "marca": "Jordan",
+    "estilo": "Basquete",
+    "cor": "Branco / Azul / Preto",
+    "cores": [
+      "Branco",
+      "Azul",
+      "Preto"
+    ],
+    "descricao": "O Air Jordan 1 High OG “University Blue” apresenta um cabedal de couro branco com sobreposições de camurça \"University Blue\". Detalhes em preto no Swoosh e no colarinho, combinados com uma entressola branca e sola azul, completam o design.",
+    "imagens": [
+      {
+        "filename": "aj1ub_1.avif",
+        "url": "/static/images/sneakers/aj1ub_1.avif",
+        "alt": "Air Jordan 1 High - Vista 1"
+      },
+      {
+        "filename": "aj1ub_2.avif",
+        "url": "/static/images/sneakers/aj1ub_2.avif",
+        "alt": "Air Jordan 1 High - Vista 2"
+      },
+      {
+        "filename": "aj1ub_3.avif",
+        "url": "/static/images/sneakers/aj1ub_3.avif",
+        "alt": "Air Jordan 1 High - Vista 3"
+      }
+    ],
+    "imagem_principal": {
+      "filename": "aj1ub_1.avif",
+      "url": "/static/images/sneakers/aj1ub_1.avif",
+      "alt": "Air Jordan 1 High"
+    }
+  },
+  {
+    "id": 8,
+    "modelo": "Air Force 1 Mid",
+    "cw": "Utility",
+    "marca": "Nike",
+    "estilo": "Basquete",
+    "cor": "Branco / Preto",
+    "cores": [
+      "Branco",
+      "Preto"
+    ],
+    "descricao": "O Nike Air Force 1 Mid '07 LV8 atualiza o clássico com um cabedal de couro texturizado branco. Ele apresenta uma sobreposição preta única no calcanhar conectada a uma tira no tornozelo e se destaca pela marca \"desconstruída\" em vários pontos do tênis.",
+    "imagens": [
+      {
+        "filename": "af1u_1.webp",
+        "url": "/static/images/sneakers/af1u_1.webp",
+        "alt": "Air Force 1 Mid - Vista 1"
+      },
+      {
+        "filename": "af1u_2.webp",
+        "url": "/static/images/sneakers/af1u_2.webp",
+        "alt": "Air Force 1 Mid - Vista 2"
+      },
+      {
+        "filename": "af1u_3.webp",
+        "url": "/static/images/sneakers/af1u_3.webp",
+        "alt": "Air Force 1 Mid - Vista 3"
+      }
+    ],
+    "imagem_principal": {
+      "filename": "af1u_1.webp",
+      "url": "/static/images/sneakers/af1u_1.webp",
+      "alt": "Air Force 1 Mid"
+    }
+  },
+  {
+    "id": 9,
+    "modelo": "Knu Skool",
+    "cw": "Black True White",
+    "marca": "Vans",
+    "estilo": "Skate",
+    "cor": "Preto / Branco",
+    "cores": [
+      "Preto",
+      "Branco"
+    ],
+    "descricao": "O Knu Skool é uma versão moderna de um clássico dos anos 90, inspirado no Old Skool. Seus traços marcantes são a língua inchada, o Sidestripe™ moldado em 3D e cadarços grandes e grossos.",
+    "imagens": [
+      {
+        "filename": "vk_1.webp",
+        "url": "/static/images/sneakers/vk_1.webp",
+        "alt": "Knu Skool - Vista 1"
+      },
+      {
+        "filename": "vk_2.webp",
+        "url": "/static/images/sneakers/vk_2.webp",
+        "alt": "Knu Skool - Vista 2"
+      },
+      {
+        "filename": "vk_3.webp",
+        "url": "/static/images/sneakers/vk_3.webp",
+        "alt": "Knu Skool - Vista 3"
+      }
+    ],
+    "imagem_principal": {
+      "filename": "vk_1.webp",
+      "url": "/static/images/sneakers/vk_1.webp",
+      "alt": "Knu Skool"
+    }
+  },
+  {
+    "id": 10,
+    "modelo": "RS-X",
+    "cw": "Puzzle",
+    "marca": "Puma",
+    "estilo": "Corrida",
+    "cor": "Vermelho / Branco / Azul",
+    "cores": [
+      "Vermelho",
+      "Branco",
+      "Azul"
+    ],
+    "descricao": "O Puma RS-X³ (RS ao cubo) é uma versão exagerada e extrema do modelo RS. Ele eleva o design a um novo nível com detalhes ampliados no cabedal, um mix de materiais marcante e cores ousadas.",
+    "imagens": [
+      {
+        "filename": "prsx_1.webp",
+        "url": "/static/images/sneakers/prsx_1.webp",
+        "alt": "RS-X - Vista 1"
+      },
+      {
+        "filename": "prsx_2.webp",
+        "url": "/static/images/sneakers/prsx_2.webp",
+        "alt": "RS-X - Vista 2"
+      },
+      {
+        "filename": "prsx_3.webp",
+        "url": "/static/images/sneakers/prsx_3.webp",
+        "alt": "RS-X - Vista 3"
+      }
+    ],
+    "imagem_principal": {
+      "filename": "prsx_1.webp",
+      "url": "/static/images/sneakers/prsx_1.webp",
+      "alt": "RS-X"
+    }
+  }
+]

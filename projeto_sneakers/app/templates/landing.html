@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% block title %}SNARE - Descubra o Mundo dos Sneakers{% endblock title %}
+{% block content %}
+<div class="landing-page">
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="hero-title">Bem-vindo à SNARE</h1>
+            <p class="hero-description">
+                Descubra, explore e organize sua coleção de sneakers favoritos. 
+                A plataforma completa para verdadeiros apaixonados por tênis.
+            </p>
+            {% if not current_user.is_authenticated %}
+            <div class="hero-actions">
+                <a href="{{ url_for('routes.register') }}" class="btn-primary btn-hero">Começar Agora</a>
+                <a href="{{ url_for('routes.login') }}" class="btn-secondary btn-hero">Entrar</a>
+            </div>
+            {% else %}
+            <div class="hero-actions">
+                <a href="{{ url_for('routes.catalogo') }}" class="btn-primary btn-hero">Ver Catálogo</a>
+            </div>
+            {% endif %}
+        </div>
+    </section>
+
+    <!-- Feature Cards -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="features-title">Por que escolher a SNARE?</h2>
+            <div class="feature-cards">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="{{ url_for('static', filename='images/sneaker_icon.png') }}" alt="Sneaker Icon">
+                    </div>
+                    <h3 class="feature-card-title">Catálogo Completo</h3>
+                    <p class="feature-card-description">
+                        Explore uma vasta coleção de sneakers das melhores marcas. 
+                        Encontre o par perfeito para seu estilo.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="{{ url_for('static', filename='images/favorite_icon.png') }}" alt="Favorite Icon">
+                    </div>
+                    <h3 class="feature-card-title">Sistema de Favoritos</h3>
+                    <p class="feature-card-description">
+                        Salve seus sneakers favoritos em um só lugar e acesse 
+                        facilmente sempre que precisar.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="{{ url_for('static', filename='images/search_icon.png') }}" alt="Search Icon">
+                    </div>
+                    <h3 class="feature-card-title">Busca Avançada</h3>
+                    <p class="feature-card-description">
+                        Filtre por marca, tipo, cor e muito mais. 
+                        Encontre exatamente o que você procura em segundos.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="{{ url_for('static', filename='images/palette_icon.png') }}" alt="Palette Icon">
+                    </div>
+                    <h3 class="feature-card-title">Descobrimento</h3>
+                    <p class="feature-card-description">
+                        Descubra novos modelos e tendências. 
+                        Explore detalhes, cores e estilos únicos.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    {% if not current_user.is_authenticated %}
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Pronto para começar sua jornada?</h2>
+                <p class="cta-description">
+                    Crie sua conta gratuita e tenha acesso completo ao catálogo SNARE.
+                </p>
+                <a href="{{ url_for('routes.register') }}" class="btn-primary btn-cta">Criar Conta Grátis</a>
+            </div>
+        </div>
+    </section>
+    {% endif %}
+</div>
+{% endblock content %}
+

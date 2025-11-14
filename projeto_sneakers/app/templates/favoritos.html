@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Favoritos{% endblock title %}
+{% block content %}
+<div class="container">
+    <section class="search-filters">
+        <div class="search-bar">
+            <input 
+                type="text" 
+                id="search-input" 
+                class="search-input" 
+                placeholder="Pesquisar por nome, marca, descrição..."
+                aria-label="Barra de pesquisa"
+            >
+        </div>
+        <div class="filters-row">
+            <select id="filter-brand" class="filter-select" aria-label="Filtrar por marca">
+                <option value="">Todas as marcas</option>
+            </select>
+            <select id="filter-type" class="filter-select" aria-label="Filtrar por tipo">
+                <option value="">Todos os tipos</option>
+            </select>
+            <select id="filter-color" class="filter-select" aria-label="Filtrar por cor">
+                <option value="">Todas as cores</option>
+            </select>
+            <button id="clear-filters" class="btn-clear" type="button">Limpar filtros</button>
+        </div>
+        <div class="results-count">
+            <span id="results-text">Carregando...</span>
+        </div>
+    </section>
+    <section class="catalog-grid">
+        <!-- Cards serão inseridos dinamicamente via JavaScript -->
+    </section>
+</div>
+{% endblock content %}
